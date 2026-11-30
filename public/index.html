@@ -1,0 +1,8 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>English Cards · 6º ano</title><link rel="stylesheet" href="style.css"></head><body>
+<header><strong>English Cards</strong><a href="professor.html">Painel do professor ↗</a></header>
+<main><p class="eyebrow">INGLÊS · 6º ANO</p><h1>Hora de praticar</h1>
+<form id="login"><label>Código do aluno<input id="code" type="password" required autocomplete="current-password"></label><button>Entrar</button></form>
+<div id="controls" hidden><div class="row"><label>Avaliação<select id="av"><option value="1">AV1 · Teste</option><option value="2">AV2 · Prova</option></select></label><label>Conteúdo<select id="topic"></select></label><button id="start">Iniciar rodada</button></div>
+<section id="practice" hidden><p id="position"></p><article><small id="tag"></small><h2 id="question"></h2></article><div id="choices"></div><p id="feedback" role="status"></p><div class="row"><button id="next" hidden>Próximo cartão</button><button id="pause" hidden>Pausar</button></div></section>
+<section id="summary" hidden><h2>Rodada concluída</h2><p id="score"></p><button id="retry" hidden>Revisar os erros</button></section></div>
+<p id="status" role="status"></p></main><script type="module" src="student.js"></script></body></html>

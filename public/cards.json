@@ -1,0 +1,1341 @@
+[
+  {
+    "id": "1-1",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "O que significa “Princess”?",
+    "choices": [
+      "princesa",
+      "rei",
+      "bruxa",
+      "castelo"
+    ],
+    "explanation": "princesa"
+  },
+  {
+    "id": "1-2",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "Como se diz “príncipe” em inglês?",
+    "choices": [
+      "Prince",
+      "Queen",
+      "Fairy",
+      "Forest"
+    ],
+    "explanation": "Prince"
+  },
+  {
+    "id": "1-3",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "O que significa “King”?",
+    "choices": [
+      "rei",
+      "bruxa",
+      "castelo",
+      "magia"
+    ],
+    "explanation": "rei"
+  },
+  {
+    "id": "1-4",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "Como se diz “rainha” em inglês?",
+    "choices": [
+      "Queen",
+      "Fairy",
+      "Forest",
+      "Dragon"
+    ],
+    "explanation": "Queen"
+  },
+  {
+    "id": "1-5",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "O que significa “Witch”?",
+    "choices": [
+      "bruxa",
+      "castelo",
+      "magia",
+      "corajoso ou corajosa"
+    ],
+    "explanation": "bruxa"
+  },
+  {
+    "id": "1-6",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "Como se diz “fada” em inglês?",
+    "choices": [
+      "Fairy",
+      "Forest",
+      "Dragon",
+      "Once upon a time"
+    ],
+    "explanation": "Fairy"
+  },
+  {
+    "id": "1-7",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "O que significa “Castle”?",
+    "choices": [
+      "castelo",
+      "magia",
+      "corajoso ou corajosa",
+      "felizes para sempre"
+    ],
+    "explanation": "castelo"
+  },
+  {
+    "id": "1-8",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "Como se diz “floresta” em inglês?",
+    "choices": [
+      "Forest",
+      "Dragon",
+      "Once upon a time",
+      "Prince"
+    ],
+    "explanation": "Forest"
+  },
+  {
+    "id": "1-9",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "O que significa “Magic”?",
+    "choices": [
+      "magia",
+      "corajoso ou corajosa",
+      "felizes para sempre",
+      "princesa"
+    ],
+    "explanation": "magia"
+  },
+  {
+    "id": "1-10",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "Como se diz “dragão” em inglês?",
+    "choices": [
+      "Dragon",
+      "Once upon a time",
+      "Prince",
+      "Queen"
+    ],
+    "explanation": "Dragon"
+  },
+  {
+    "id": "1-11",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "O que significa “Brave”?",
+    "choices": [
+      "corajoso ou corajosa",
+      "felizes para sempre",
+      "princesa",
+      "rei"
+    ],
+    "explanation": "corajoso ou corajosa"
+  },
+  {
+    "id": "1-12",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "Como se diz “era uma vez” em inglês?",
+    "choices": [
+      "Once upon a time",
+      "Prince",
+      "Queen",
+      "Fairy"
+    ],
+    "explanation": "Once upon a time"
+  },
+  {
+    "id": "1-13",
+    "av": 1,
+    "topic": "Contos de fadas",
+    "question": "O que significa “Happily ever after”?",
+    "choices": [
+      "felizes para sempre",
+      "princesa",
+      "rei",
+      "bruxa"
+    ],
+    "explanation": "felizes para sempre"
+  },
+  {
+    "id": "2-1",
+    "av": 1,
+    "topic": "Histórias e interpretação",
+    "question": "O que é um fairy tale?",
+    "choices": [
+      "Um conto de fadas",
+      "Um guia de viagem",
+      "Um cartaz de cinema",
+      "Uma resenha"
+    ],
+    "explanation": "Um conto de fadas. Pode ter magia, como uma bruxa que lança um feitiço."
+  },
+  {
+    "id": "2-2",
+    "av": 1,
+    "topic": "Histórias e interpretação",
+    "question": "Em uma narrativa, o que são characters?",
+    "choices": [
+      "Os personagens",
+      "Os capítulos",
+      "Os lugares",
+      "Os conflitos"
+    ],
+    "explanation": "Os personagens que participam da história."
+  },
+  {
+    "id": "2-3",
+    "av": 1,
+    "topic": "Histórias e interpretação",
+    "question": "O que o setting informa?",
+    "choices": [
+      "Onde e quando ocorre a história",
+      "Quem escreveu a história",
+      "Como termina a história",
+      "Qual é o título"
+    ],
+    "explanation": "Onde e quando a história acontece."
+  },
+  {
+    "id": "2-4",
+    "av": 1,
+    "topic": "Histórias e interpretação",
+    "question": "O que é o plot?",
+    "choices": [
+      "O enredo",
+      "O cenário",
+      "O título",
+      "O autor"
+    ],
+    "explanation": "O enredo, ou seja, os acontecimentos da história."
+  },
+  {
+    "id": "2-5",
+    "av": 1,
+    "topic": "Histórias e interpretação",
+    "question": "Como se diz “início, meio e fim”?",
+    "choices": [
+      "Beginning, middle and ending",
+      "Ending, middle and beginning",
+      "Middle, beginning and ending",
+      "Beginning, ending and middle"
+    ],
+    "explanation": "Beginning, middle and ending."
+  },
+  {
+    "id": "2-6",
+    "av": 1,
+    "topic": "Histórias e interpretação",
+    "question": "“She lived in a beautiful castle.” Onde a princesa morava?",
+    "choices": [
+      "In a castle",
+      "In a forest",
+      "In a tower in town",
+      "In a village"
+    ],
+    "explanation": "She lived in a castle. Ela morava em um castelo."
+  },
+  {
+    "id": "2-7",
+    "av": 1,
+    "topic": "Histórias e interpretação",
+    "question": "“She went to the forest and helped a little dragon.” Quem recebeu ajuda?",
+    "choices": [
+      "A little dragon",
+      "A princess",
+      "A witch",
+      "A prince"
+    ],
+    "explanation": "A little dragon. Um pequeno dragão."
+  },
+  {
+    "id": "2-8",
+    "av": 1,
+    "topic": "Histórias e interpretação",
+    "question": "“They became friends and lived happily ever after.” Como termina a história?",
+    "choices": [
+      "Eles ficam amigos e vivem felizes",
+      "Eles se perdem na floresta",
+      "Eles se tornam inimigos",
+      "Eles fogem do castelo"
+    ],
+    "explanation": "A princesa e o dragão ficam amigos e vivem felizes para sempre."
+  },
+  {
+    "id": "3-1",
+    "av": 1,
+    "topic": "Cinema",
+    "question": "O que significa “Movie”?",
+    "choices": [
+      "filme",
+      "personagem principal",
+      "amizade",
+      "conflito"
+    ],
+    "explanation": "filme"
+  },
+  {
+    "id": "3-2",
+    "av": 1,
+    "topic": "Cinema",
+    "question": "Como se diz “história” em inglês?",
+    "choices": [
+      "Story",
+      "Adventure",
+      "Family",
+      "Journey"
+    ],
+    "explanation": "Story"
+  },
+  {
+    "id": "3-3",
+    "av": 1,
+    "topic": "Cinema",
+    "question": "O que significa “Main character”?",
+    "choices": [
+      "personagem principal",
+      "amizade",
+      "conflito",
+      "mistério"
+    ],
+    "explanation": "personagem principal"
+  },
+  {
+    "id": "3-4",
+    "av": 1,
+    "topic": "Cinema",
+    "question": "Como se diz “aventura” em inglês?",
+    "choices": [
+      "Adventure",
+      "Family",
+      "Journey",
+      "Story"
+    ],
+    "explanation": "Adventure"
+  },
+  {
+    "id": "3-5",
+    "av": 1,
+    "topic": "Cinema",
+    "question": "O que significa “Friendship”?",
+    "choices": [
+      "amizade",
+      "conflito",
+      "mistério",
+      "filme"
+    ],
+    "explanation": "amizade"
+  },
+  {
+    "id": "3-6",
+    "av": 1,
+    "topic": "Cinema",
+    "question": "Como se diz “família” em inglês?",
+    "choices": [
+      "Family",
+      "Journey",
+      "Story",
+      "Adventure"
+    ],
+    "explanation": "Family"
+  },
+  {
+    "id": "3-7",
+    "av": 1,
+    "topic": "Cinema",
+    "question": "O que significa “Conflict”?",
+    "choices": [
+      "conflito",
+      "mistério",
+      "filme",
+      "personagem principal"
+    ],
+    "explanation": "conflito"
+  },
+  {
+    "id": "3-8",
+    "av": 1,
+    "topic": "Cinema",
+    "question": "Como se diz “jornada” em inglês?",
+    "choices": [
+      "Journey",
+      "Story",
+      "Adventure",
+      "Family"
+    ],
+    "explanation": "Journey"
+  },
+  {
+    "id": "3-9",
+    "av": 1,
+    "topic": "Cinema",
+    "question": "O que significa “Mystery”?",
+    "choices": [
+      "mistério",
+      "filme",
+      "personagem principal",
+      "amizade"
+    ],
+    "explanation": "mistério"
+  },
+  {
+    "id": "4-1",
+    "av": 1,
+    "topic": "Cinema e adjetivos",
+    "question": "Qual texto resume o enredo de um filme?",
+    "choices": [
+      "Movie synopsis",
+      "Movie poster",
+      "Movie ticket",
+      "Movie review"
+    ],
+    "explanation": "Movie synopsis (sinopse)."
+  },
+  {
+    "id": "4-2",
+    "av": 1,
+    "topic": "Cinema e adjetivos",
+    "question": "Qual material divulga um filme com imagens e título?",
+    "choices": [
+      "Movie poster",
+      "Movie review",
+      "Movie synopsis",
+      "Movie script"
+    ],
+    "explanation": "Movie poster (cartaz de filme)."
+  },
+  {
+    "id": "4-3",
+    "av": 1,
+    "topic": "Cinema e adjetivos",
+    "question": "“I loved the movie. The ending was exciting!” Que tipo de texto apresenta essa opinião?",
+    "choices": [
+      "Movie review",
+      "Movie poster",
+      "Movie ticket",
+      "Travel guide"
+    ],
+    "explanation": "Uma movie review (resenha). Quem escreve avalia o filme."
+  },
+  {
+    "id": "4-4",
+    "av": 1,
+    "topic": "Cinema e adjetivos",
+    "question": "Quais palavras descrevem o dragão em “a small, friendly dragon”?",
+    "choices": [
+      "Small e friendly",
+      "Small e dragon",
+      "Friendly e dragon",
+      "A e dragon"
+    ],
+    "explanation": "Small (pequeno) e friendly (amigável). São adjetivos."
+  },
+  {
+    "id": "4-5",
+    "av": 1,
+    "topic": "Cinema e adjetivos",
+    "question": "Organize “princess / a / brave”.",
+    "choices": [
+      "A brave princess",
+      "A princess brave",
+      "Brave a princess",
+      "Princess a brave"
+    ],
+    "explanation": "A brave princess. Aqui o adjetivo brave vem antes de princess."
+  },
+  {
+    "id": "4-6",
+    "av": 1,
+    "topic": "Cinema e adjetivos",
+    "question": "Como dizer “dois castelos antigos” usando old?",
+    "choices": [
+      "Two old castles",
+      "Two olds castles",
+      "Two old castle",
+      "Two castle old"
+    ],
+    "explanation": "Two old castles. O adjetivo old tem a mesma forma no singular e no plural."
+  },
+  {
+    "id": "5-1",
+    "av": 1,
+    "topic": "Guia de viagem",
+    "question": "Para que serve um travel guide?",
+    "choices": [
+      "Para planejar uma visita",
+      "Para avaliar um filme",
+      "Para contar um conto de fadas",
+      "Para apresentar um personagem"
+    ],
+    "explanation": "Um guia de viagem ajuda a planejar uma visita com informações sobre lugares, transporte e atrações."
+  },
+  {
+    "id": "5-2",
+    "av": 1,
+    "topic": "Guia de viagem",
+    "question": "“You can visit the castle by bus.” Qual transporte o guia indica?",
+    "choices": [
+      "By bus",
+      "By train",
+      "By bike",
+      "By car"
+    ],
+    "explanation": "By bus. De ônibus."
+  },
+  {
+    "id": "5-3",
+    "av": 1,
+    "topic": "Guia de viagem",
+    "question": "“The museum opens at nine.” A que horas o museu abre?",
+    "choices": [
+      "Às nove horas",
+      "Às oito horas",
+      "Às dez horas",
+      "Ao meio-dia"
+    ],
+    "explanation": "At nine. Às nove horas."
+  },
+  {
+    "id": "5-4",
+    "av": 1,
+    "topic": "Guia de viagem",
+    "question": "Que objeto é um map e para que serve em uma viagem?",
+    "choices": [
+      "Um mapa para localizar lugares",
+      "Um bilhete para entrar no trem",
+      "Uma mala para levar roupas",
+      "Uma câmera para tirar fotos"
+    ],
+    "explanation": "É um mapa. Ele ajuda a localizar lugares."
+  },
+  {
+    "id": "5-5",
+    "av": 1,
+    "topic": "Guia de viagem",
+    "question": "Como perguntar em inglês onde fica a estação de trem?",
+    "choices": [
+      "Where is the train station?",
+      "When does the train leave?",
+      "How much is a train ticket?",
+      "Is this your train ticket?"
+    ],
+    "explanation": "Where is the train station?"
+  },
+  {
+    "id": "5-6",
+    "av": 1,
+    "topic": "Guia de viagem",
+    "question": "Em um guia, o que significa “Explore farther”?",
+    "choices": [
+      "Explore mais longe",
+      "Volte mais cedo",
+      "Caminhe mais devagar",
+      "Espere aqui"
+    ],
+    "explanation": "Explore mais longe. É um convite para conhecer lugares mais distantes."
+  },
+  {
+    "id": "6-1",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Complete com live. “I ___ near the park.”",
+    "choices": [
+      "live",
+      "lives",
+      "living",
+      "is live"
+    ],
+    "explanation": "I live near the park. Com I, usamos live."
+  },
+  {
+    "id": "6-2",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Complete com live. “She ___ near the park.”",
+    "choices": [
+      "lives",
+      "live",
+      "living",
+      "is live"
+    ],
+    "explanation": "She lives near the park. Com she, live recebe -s."
+  },
+  {
+    "id": "6-3",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Complete com play. “He ___ soccer.”",
+    "choices": [
+      "plays",
+      "play",
+      "plaies",
+      "playing"
+    ],
+    "explanation": "He plays soccer. Vogal antes do y → acrescentamos -s."
+  },
+  {
+    "id": "6-4",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Complete com go. “She ___ to school.”",
+    "choices": [
+      "goes",
+      "go",
+      "going",
+      "gos"
+    ],
+    "explanation": "She goes to school."
+  },
+  {
+    "id": "6-5",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Complete com watch. “He ___ movies.”",
+    "choices": [
+      "watches",
+      "watch",
+      "watchs",
+      "watching"
+    ],
+    "explanation": "He watches movies."
+  },
+  {
+    "id": "6-6",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Complete com study. “She ___ English.”",
+    "choices": [
+      "studies",
+      "studys",
+      "study",
+      "studying"
+    ],
+    "explanation": "She studies English. Consoante antes do y → trocamos y por -ies."
+  },
+  {
+    "id": "6-7",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Complete com have. “He ___ a map.”",
+    "choices": [
+      "has",
+      "have",
+      "haves",
+      "having"
+    ],
+    "explanation": "He has a map."
+  },
+  {
+    "id": "6-8",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Complete com work. “It ___ well.”",
+    "choices": [
+      "works",
+      "work",
+      "working",
+      "workes"
+    ],
+    "explanation": "It works well."
+  },
+  {
+    "id": "6-9",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Complete com travel. “We ___ in July.”",
+    "choices": [
+      "travel",
+      "travels",
+      "traveling",
+      "traveles"
+    ],
+    "explanation": "We travel in July."
+  },
+  {
+    "id": "6-10",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Passe para a negativa. “They play soccer.”",
+    "choices": [
+      "They don’t play soccer.",
+      "They doesn’t play soccer.",
+      "They don’t plays soccer.",
+      "They not play soccer."
+    ],
+    "explanation": "They don’t play soccer."
+  },
+  {
+    "id": "6-11",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Passe para a negativa. “She studies French.”",
+    "choices": [
+      "She doesn’t study French.",
+      "She don’t study French.",
+      "She doesn’t studies French.",
+      "She not studies French."
+    ],
+    "explanation": "She doesn’t study French. Depois de doesn’t, use study."
+  },
+  {
+    "id": "6-12",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Transforme em pergunta. “You like movies.”",
+    "choices": [
+      "Do you like movies?",
+      "Does you like movies?",
+      "Do you likes movies?",
+      "You does like movies?"
+    ],
+    "explanation": "Do you like movies?"
+  },
+  {
+    "id": "6-13",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Transforme em pergunta. “He lives here.”",
+    "choices": [
+      "Does he live here?",
+      "Does he lives here?",
+      "Do he live here?",
+      "Do he lives here?"
+    ],
+    "explanation": "Does he live here?"
+  },
+  {
+    "id": "6-14",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Corrija a pergunta “Does she studies English?”",
+    "choices": [
+      "Does she study English?",
+      "Do she study English?",
+      "Does she studies English?",
+      "Do she studies English?"
+    ],
+    "explanation": "Does she study English? Depois de does, o verbo principal fica na forma básica."
+  },
+  {
+    "id": "6-15",
+    "av": 2,
+    "topic": "Simple Present",
+    "question": "Quando usamos o Simple Present em “I walk to school every day”?",
+    "choices": [
+      "Para falar de uma rotina",
+      "Para narrar um fato passado",
+      "Para descrever uma ação que acabou",
+      "Para dar uma ordem"
+    ],
+    "explanation": "Para falar de uma rotina. Every day significa todos os dias."
+  },
+  {
+    "id": "7-1",
+    "av": 2,
+    "topic": "Preposições de lugar",
+    "question": "As chaves estão dentro da bolsa. “The keys are ___ the bag.”",
+    "choices": [
+      "In",
+      "On",
+      "Under",
+      "Behind"
+    ],
+    "explanation": "In — dentro de."
+  },
+  {
+    "id": "7-2",
+    "av": 2,
+    "topic": "Preposições de lugar",
+    "question": "O livro está sobre a mesa. “The book is ___ the table.”",
+    "choices": [
+      "On",
+      "Under",
+      "Behind",
+      "In front of"
+    ],
+    "explanation": "On — sobre, em contato com a superfície."
+  },
+  {
+    "id": "7-3",
+    "av": 2,
+    "topic": "Preposições de lugar",
+    "question": "O gato está debaixo da cadeira. “The cat is ___ the chair.”",
+    "choices": [
+      "Under",
+      "Behind",
+      "In front of",
+      "Next to"
+    ],
+    "explanation": "Under — debaixo de."
+  },
+  {
+    "id": "7-4",
+    "av": 2,
+    "topic": "Preposições de lugar",
+    "question": "A bicicleta está atrás da casa. “The bike is ___ the house.”",
+    "choices": [
+      "Behind",
+      "In front of",
+      "Next to",
+      "Between"
+    ],
+    "explanation": "Behind — atrás de."
+  },
+  {
+    "id": "7-5",
+    "av": 2,
+    "topic": "Preposições de lugar",
+    "question": "Estou bem na frente da porta. “I am ___ the door.”",
+    "choices": [
+      "In front of",
+      "Next to",
+      "Between",
+      "Near"
+    ],
+    "explanation": "In front of — na frente de."
+  },
+  {
+    "id": "7-6",
+    "av": 2,
+    "topic": "Preposições de lugar",
+    "question": "A escola fica ao lado do parque. “The school is ___ the park.”",
+    "choices": [
+      "Next to",
+      "Between",
+      "Near",
+      "Opposite"
+    ],
+    "explanation": "Next to — ao lado de."
+  },
+  {
+    "id": "7-7",
+    "av": 2,
+    "topic": "Preposições de lugar",
+    "question": "O banco fica entre duas lojas. “The bank is ___ two shops.”",
+    "choices": [
+      "Between",
+      "Near",
+      "Opposite",
+      "In"
+    ],
+    "explanation": "Between — entre."
+  },
+  {
+    "id": "7-8",
+    "av": 2,
+    "topic": "Preposições de lugar",
+    "question": "A farmácia fica perto da escola. “The pharmacy is ___ the school.”",
+    "choices": [
+      "Near",
+      "Opposite",
+      "In",
+      "On"
+    ],
+    "explanation": "Near — perto de."
+  },
+  {
+    "id": "7-9",
+    "av": 2,
+    "topic": "Preposições de lugar",
+    "question": "O banco fica de frente para o mercado, do outro lado da rua. “The bank is ___ the supermarket.”",
+    "choices": [
+      "Opposite",
+      "In",
+      "On",
+      "Under"
+    ],
+    "explanation": "Opposite — em frente a, do lado oposto."
+  },
+  {
+    "id": "8-1",
+    "av": 2,
+    "topic": "Preposições de movimento",
+    "question": "Vou para a escola. “I go ___ school.”",
+    "choices": [
+      "To",
+      "Into",
+      "Out of",
+      "Across"
+    ],
+    "explanation": "To — para. Indica o destino."
+  },
+  {
+    "id": "8-2",
+    "av": 2,
+    "topic": "Preposições de movimento",
+    "question": "Entre no prédio. “Go ___ the building.”",
+    "choices": [
+      "Into",
+      "Out of",
+      "Across",
+      "Through"
+    ],
+    "explanation": "Into — para dentro de."
+  },
+  {
+    "id": "8-3",
+    "av": 2,
+    "topic": "Preposições de movimento",
+    "question": "Saia da loja. “Walk ___ the shop.”",
+    "choices": [
+      "Out of",
+      "Across",
+      "Through",
+      "Along"
+    ],
+    "explanation": "Out of — para fora de."
+  },
+  {
+    "id": "8-4",
+    "av": 2,
+    "topic": "Preposições de movimento",
+    "question": "Atravesse a rua. “Walk ___ the street.”",
+    "choices": [
+      "Across",
+      "Through",
+      "Along",
+      "Around"
+    ],
+    "explanation": "Across — de um lado ao outro."
+  },
+  {
+    "id": "8-5",
+    "av": 2,
+    "topic": "Preposições de movimento",
+    "question": "Atravesse o túnel por dentro. “Walk ___ the tunnel.”",
+    "choices": [
+      "Through",
+      "Along",
+      "Around",
+      "Up"
+    ],
+    "explanation": "Through — através de, pelo interior."
+  },
+  {
+    "id": "8-6",
+    "av": 2,
+    "topic": "Preposições de movimento",
+    "question": "Caminhe ao longo da avenida. “Walk ___ the avenue.”",
+    "choices": [
+      "Along",
+      "Around",
+      "Up",
+      "Down"
+    ],
+    "explanation": "Along — ao longo de."
+  },
+  {
+    "id": "8-7",
+    "av": 2,
+    "topic": "Preposições de movimento",
+    "question": "Caminhe ao redor do lago. “Walk ___ the lake.”",
+    "choices": [
+      "Around",
+      "Up",
+      "Down",
+      "Past"
+    ],
+    "explanation": "Around — ao redor de."
+  },
+  {
+    "id": "8-8",
+    "av": 2,
+    "topic": "Preposições de movimento",
+    "question": "Suba as escadas. “Go ___ the stairs.”",
+    "choices": [
+      "Up",
+      "Down",
+      "Past",
+      "To"
+    ],
+    "explanation": "Up — para cima."
+  },
+  {
+    "id": "8-9",
+    "av": 2,
+    "topic": "Preposições de movimento",
+    "question": "Desça as escadas. “Go ___ the stairs.”",
+    "choices": [
+      "Down",
+      "Past",
+      "To",
+      "Into"
+    ],
+    "explanation": "Down — para baixo."
+  },
+  {
+    "id": "8-10",
+    "av": 2,
+    "topic": "Preposições de movimento",
+    "question": "Passe pela padaria e continue. “Walk ___ the bakery.”",
+    "choices": [
+      "Past",
+      "To",
+      "Into",
+      "Out of"
+    ],
+    "explanation": "Past — passando por."
+  },
+  {
+    "id": "9-1",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "O que significa “Neighborhood”?",
+    "choices": [
+      "bairro",
+      "avenida",
+      "padaria",
+      "farmácia"
+    ],
+    "explanation": "bairro"
+  },
+  {
+    "id": "9-2",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "Como se diz “rua” em inglês?",
+    "choices": [
+      "Street",
+      "School",
+      "Supermarket",
+      "Hospital"
+    ],
+    "explanation": "Street"
+  },
+  {
+    "id": "9-3",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "O que significa “Avenue”?",
+    "choices": [
+      "avenida",
+      "padaria",
+      "farmácia",
+      "banco"
+    ],
+    "explanation": "avenida"
+  },
+  {
+    "id": "9-4",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "Como se diz “escola” em inglês?",
+    "choices": [
+      "School",
+      "Supermarket",
+      "Hospital",
+      "Restaurant"
+    ],
+    "explanation": "School"
+  },
+  {
+    "id": "9-5",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "O que significa “Bakery”?",
+    "choices": [
+      "padaria",
+      "farmácia",
+      "banco",
+      "parque"
+    ],
+    "explanation": "padaria"
+  },
+  {
+    "id": "9-6",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "Como se diz “supermercado” em inglês?",
+    "choices": [
+      "Supermarket",
+      "Hospital",
+      "Restaurant",
+      "Library"
+    ],
+    "explanation": "Supermarket"
+  },
+  {
+    "id": "9-7",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "O que significa “Pharmacy”?",
+    "choices": [
+      "farmácia",
+      "banco",
+      "parque",
+      "igreja"
+    ],
+    "explanation": "farmácia"
+  },
+  {
+    "id": "9-8",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "Como se diz “hospital” em inglês?",
+    "choices": [
+      "Hospital",
+      "Restaurant",
+      "Library",
+      "Police station"
+    ],
+    "explanation": "Hospital"
+  },
+  {
+    "id": "9-9",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "O que significa “Bank”?",
+    "choices": [
+      "banco",
+      "parque",
+      "igreja",
+      "ponto de ônibus"
+    ],
+    "explanation": "banco"
+  },
+  {
+    "id": "9-10",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "Como se diz “restaurante” em inglês?",
+    "choices": [
+      "Restaurant",
+      "Library",
+      "Police station",
+      "Shopping mall"
+    ],
+    "explanation": "Restaurant"
+  },
+  {
+    "id": "9-11",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "O que significa “Park”?",
+    "choices": [
+      "parque",
+      "igreja",
+      "ponto de ônibus",
+      "bairro"
+    ],
+    "explanation": "parque"
+  },
+  {
+    "id": "9-12",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "Como se diz “biblioteca” em inglês?",
+    "choices": [
+      "Library",
+      "Police station",
+      "Shopping mall",
+      "Street"
+    ],
+    "explanation": "Library"
+  },
+  {
+    "id": "9-13",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "O que significa “Church”?",
+    "choices": [
+      "igreja",
+      "ponto de ônibus",
+      "bairro",
+      "avenida"
+    ],
+    "explanation": "igreja"
+  },
+  {
+    "id": "9-14",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "Como se diz “delegacia” em inglês?",
+    "choices": [
+      "Police station",
+      "Shopping mall",
+      "Street",
+      "School"
+    ],
+    "explanation": "Police station"
+  },
+  {
+    "id": "9-15",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "O que significa “Bus stop”?",
+    "choices": [
+      "ponto de ônibus",
+      "bairro",
+      "avenida",
+      "padaria"
+    ],
+    "explanation": "ponto de ônibus"
+  },
+  {
+    "id": "9-16",
+    "av": 2,
+    "topic": "Meu bairro",
+    "question": "Como se diz “shopping center” em inglês?",
+    "choices": [
+      "Shopping mall",
+      "Street",
+      "School",
+      "Supermarket"
+    ],
+    "explanation": "Shopping mall"
+  },
+  {
+    "id": "10-1",
+    "av": 2,
+    "topic": "Como chegar?",
+    "question": "Como perguntar “Onde fica o banco?”",
+    "choices": [
+      "Where is the bank?",
+      "When does the bank open?",
+      "Is this your bank?",
+      "What is a bank?"
+    ],
+    "explanation": "Where is the bank?"
+  },
+  {
+    "id": "10-2",
+    "av": 2,
+    "topic": "Como chegar?",
+    "question": "Como perguntar “Como chego à escola?”",
+    "choices": [
+      "How can I get to the school?",
+      "How big is the school?",
+      "When does school start?",
+      "Who goes to the school?"
+    ],
+    "explanation": "How can I get to the school?"
+  },
+  {
+    "id": "10-3",
+    "av": 2,
+    "topic": "Como chegar?",
+    "question": "Como perguntar se há uma farmácia por perto?",
+    "choices": [
+      "Is there a pharmacy near here?",
+      "Is the pharmacy open today?",
+      "Is the pharmacy expensive?",
+      "Who works at the pharmacy?"
+    ],
+    "explanation": "Is there a pharmacy near here?"
+  },
+  {
+    "id": "10-4",
+    "av": 2,
+    "topic": "Como chegar?",
+    "question": "Como perguntar onde fica o supermercado?",
+    "choices": [
+      "Where is the supermarket?",
+      "Is the supermarket open?",
+      "When does the supermarket close?",
+      "What is in the supermarket?"
+    ],
+    "explanation": "Where is the supermarket?"
+  },
+  {
+    "id": "10-5",
+    "av": 2,
+    "topic": "Como chegar?",
+    "question": "Alguém diz “Go straight ahead”. O que você faz?",
+    "choices": [
+      "Sigo em frente",
+      "Viro à direita",
+      "Volto ao início",
+      "Viro à esquerda"
+    ],
+    "explanation": "Sigo em frente."
+  },
+  {
+    "id": "10-6",
+    "av": 2,
+    "topic": "Como chegar?",
+    "question": "Como orientar alguém a virar à esquerda?",
+    "choices": [
+      "Turn left.",
+      "Turn right.",
+      "Go straight ahead.",
+      "Cross the street."
+    ],
+    "explanation": "Turn left."
+  },
+  {
+    "id": "10-7",
+    "av": 2,
+    "topic": "Como chegar?",
+    "question": "Como orientar alguém a virar à direita?",
+    "choices": [
+      "Turn right.",
+      "Turn left.",
+      "Go straight ahead.",
+      "Cross the street."
+    ],
+    "explanation": "Turn right."
+  },
+  {
+    "id": "10-8",
+    "av": 2,
+    "topic": "Como chegar?",
+    "question": "O que significa “Cross the street”?",
+    "choices": [
+      "Atravesse a rua",
+      "Siga pela rua",
+      "Volte pela rua",
+      "Vire na esquina"
+    ],
+    "explanation": "Atravesse a rua."
+  },
+  {
+    "id": "10-9",
+    "av": 2,
+    "topic": "Como chegar?",
+    "question": "Diga “Fica ao lado da escola”.",
+    "choices": [
+      "It’s next to the school.",
+      "It’s behind the school.",
+      "It’s inside the school.",
+      "It’s opposite the school."
+    ],
+    "explanation": "It’s next to the school."
+  },
+  {
+    "id": "10-10",
+    "av": 2,
+    "topic": "Como chegar?",
+    "question": "Diga “Fica em frente ao parque”, do outro lado da rua.",
+    "choices": [
+      "It’s opposite the park.",
+      "It’s inside the park.",
+      "It’s behind the park.",
+      "It’s next to the park."
+    ],
+    "explanation": "It’s opposite the park."
+  },
+  {
+    "id": "10-11",
+    "av": 2,
+    "topic": "Como chegar?",
+    "question": "“The bakery is on your right.” De que lado fica a padaria?",
+    "choices": [
+      "À direita",
+      "À esquerda",
+      "Na sua frente",
+      "Atrás de você"
+    ],
+    "explanation": "À sua direita. On your left significa à sua esquerda."
+  }
+]
